@@ -88,7 +88,7 @@ If your research uncovers a vulnerability or active campaign, coordinate disclos
 
 ## License
 
-Choose an appropriate license (e.g., MIT) that matches your intent. This repository is provided for education and defensive research only.
+Not registered Yet
 
 ---
 
